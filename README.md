@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=10B981&center=true&vCenter=true&width=680&lines=Ol%C3%A1!+Eu+sou+a+Adrielly+Souza+%F0%9F%91%8B;Software+Engineering+%7C+Data+%26+APIs+%7C+AI+Systems;Google+Student+Ambassador+%7C+Aspire+Leaders+2026" alt="Typing SVG" />
+  <img src="./assets/banner.jpg" alt="Adrielly Souza — Software Engineering, Data & AI" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=680&lines=Ol%C3%A1!+Eu+sou+a+Adrielly+Souza+%F0%9F%91%8B;Software+Engineering+%7C+Data+%26+APIs+%7C+AI+Systems;Google+Student+Ambassador+%7C+Aspire+Leaders+2026" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -65,6 +69,10 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Adriellykerolyn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adriellykerolyn&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </p>
 
 ---
