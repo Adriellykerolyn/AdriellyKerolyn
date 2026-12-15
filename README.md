@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.jpg" alt="Adrielly Souza — Software Engineering, Data & AI" width="100%" />
+  <img src="./assets/banner.jpg" alt="Adrielly Souza — Software Engineering, Data & AI" width="600" />
 </div>
 
 <div align="center">
