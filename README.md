@@ -30,17 +30,6 @@
 
 ---
 
-### 🚀 Projetos & Entregas em Destaque
-
-| Projeto | O que é & Impacto | Stack |
-| :--- | :--- | :--- |
-| **🌡️ IRIF — Índice de Risco de Incêndio Florestal** | Projeto municipal de educação climática em escolas selecionado na **UNESCO Digital Learning Week 2026**. Atuação como desenvolvedora do site, interações e integração via API das estações meteorológicas (HexaClima). | `React` · `TypeScript` · `Supabase` · `PostgreSQL` · `Leaflet` |
-| **🛰️ SMIIC — Inteligência Climática** *(em implantação)* | Sistema integrado entre secretarias e Defesa Civil com Portal Web, App Mobile e banco geoespacial com RLS. | `Next.js` · `React Native` · `Expo` · `Supabase` · `Recharts` |
-| **🎓 UC-SCM — Universidade Corporativa** | Plataforma web e pipeline de dados para capacitação contínua de servidores públicos em ODS. | `Web` · `Google Apps Script` · `Sheets` · `Supabase` |
-| **💼 Career Hub & Idiomas Academy** | Hub pessoal de candidaturas com Radar de Vagas, Gerador de Currículos ATS com IA, Laboratório de 30 Projetos e Academy A1→C2 / TOEFL. | `React` · `Vite` · `Tailwind` · `Gemini API` · `Vercel` |
-
----
-
 ### 🛠️ Stack & Ferramentas
 
 <p align="center">
